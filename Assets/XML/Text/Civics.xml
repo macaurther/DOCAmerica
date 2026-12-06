@@ -2256,19 +2256,19 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CIVIC_CREOLISM_STRATEGY</Tag>
-		<English>Extra [ICON_CULTURE] in all cities; all [ICON_RELIGION] buildings provide religion effect if state [ICON_RELIGION] is present; nearby tribes do not spawn raiders</English>
-		<French>Extra [ICON_CULTURE] in all cities; all [ICON_RELIGION] buildings provide religion effect if state [ICON_RELIGION] is present; nearby tribes do not spawn raiders</French>
-		<German>Extra [ICON_CULTURE] in all cities; all [ICON_RELIGION] buildings provide religion effect if state [ICON_RELIGION] is present; nearby tribes do not spawn raiders</German>
-		<Italian>Extra [ICON_CULTURE] in all cities; all [ICON_RELIGION] buildings provide religion effect if state [ICON_RELIGION] is present; nearby tribes do not spawn raiders</Italian>
-		<Spanish>Extra [ICON_CULTURE] in all cities; all [ICON_RELIGION] buildings provide religion effect if state [ICON_RELIGION] is present; nearby tribes do not spawn raiders</Spanish>
+		<English>Extra [ICON_CULTURE] in all cities; all [ICON_RELIGION] buildings provide religion effect if state [ICON_RELIGION] is present; your cities do not trigger tribal raids</English>
+		<French>Extra [ICON_CULTURE] in all cities; all [ICON_RELIGION] buildings provide religion effect if state [ICON_RELIGION] is present; your cities do not trigger tribal raids</French>
+		<German>Extra [ICON_CULTURE] in all cities; all [ICON_RELIGION] buildings provide religion effect if state [ICON_RELIGION] is present; your cities do not trigger tribal raids</German>
+		<Italian>Extra [ICON_CULTURE] in all cities; all [ICON_RELIGION] buildings provide religion effect if state [ICON_RELIGION] is present; your cities do not trigger tribal raids</Italian>
+		<Spanish>Extra [ICON_CULTURE] in all cities; all [ICON_RELIGION] buildings provide religion effect if state [ICON_RELIGION] is present; your cities do not trigger tribal raids</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CIVIC_CREOLISM_HELP</Tag>
-		<English>[ICON_BULLET]Nearby tribes do not spawn raiders</English>
-		<French>[ICON_BULLET]Nearby tribes do not spawn raiders</French>
-		<German>[ICON_BULLET]Nearby tribes do not spawn raiders</German>
-		<Italian>[ICON_BULLET]Nearby tribes do not spawn raiders</Italian>
-		<Spanish>[ICON_BULLET]Nearby tribes do not spawn raiders</Spanish>
+		<English>[ICON_BULLET]Your cities do not trigger tribal raids</English>
+		<French>[ICON_BULLET]Your cities do not trigger tribal raids</French>
+		<German>[ICON_BULLET]Your cities do not trigger tribal raids</German>
+		<Italian>[ICON_BULLET]Your cities do not trigger tribal raids</Italian>
+		<Spanish>[ICON_BULLET]Your cities do not trigger tribal raids</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CIVIC_EMANCIPATION_STRATEGY</Tag>

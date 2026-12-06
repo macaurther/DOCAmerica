@@ -200,8 +200,21 @@ def nativeTechOnConquest(iOwner, iPlayer, city):
 
 @handler("BeginGameTurn")
 def defendTribes(iGameTurn):
+	if iGameTurn <= 0:
+		return
+
+	iPeriod = max(1, scale(5))
+	iBatch = iGameTurn % iPeriod
+
+	# Check one batch of plots per turn
+	for iPlot in xrange(iBatch, iWorldX * iWorldY, iPeriod):
+		y, x = divmod(iPlot, iWorldX)
+		pPlot = plot(x, y)
+		if pPlot.getImprovementType() in [iTribe, iContactedTribe]:
+			spawnTribeRaiders(pPlot)
+
 	# Every 5 turns, attempt to replenish tribes' forces
-	if iGameTurn % scale(5) == 0 and iGameTurn > 0:
+	if iBatch == 0:
 		iHandicap = infos.handicap().getBarbarianSpawnModifier()
 		iMaxUnits = 2 + iHandicap
 		if year() > year(1): iMaxUnits += 1
@@ -214,7 +227,6 @@ def defendTribes(iGameTurn):
 				pPlot = plot(x,y)
 				if pPlot.getImprovementType() in [iTribe, iContactedTribe]:
 					replenishTribe(pPlot, iMaxUnits)
-					spawnTribeRaiders(pPlot)
 
 					# If it has been a while since the tribe was threatened, pack units back in
 					if(pPlot.getTribeThreatenTurn() + 8 < iGameTurn):
@@ -244,7 +256,8 @@ def spawnTribeRaiders(pPlot):
 	lContributors = []
 	lHumanContributors = []
 	for iPlayer in players.major().existing():
-		iCiv = civ(iPlayer)
+		if pPlot.getCulture(iPlayer) <= 100:
+			continue
 		if iCreolism in Civics.player(iPlayer):
 			continue
 		if iHarmony in Civics.player(iPlayer):

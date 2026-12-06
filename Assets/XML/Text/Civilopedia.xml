@@ -4513,7 +4513,7 @@ Your stability level can change during a stability check. As long it is higher t
 [ICON_BULLET]The [LINK=TECH_INTERPRETATION]Linguistics[\LINK] and the [LINK=TECH_INTERPRETATION]Localization[\LINK] technologies boost bonuses received for contacting tribes. This could be more money, more XP, or better units. 
 [ICON_BULLET]Contacted Tribes can be Converted by expending a Missionary of your state religion. This counts as a religion spread. Converted Tribes turn into the Improvement for the bonus they're on, or a [LINK=IMPROVEMENT_COTTAGE]Cottage[\LINK] if their tile has no bonus.
 [H2]Raiders:[\H2]
-[PARAGRAPH:1]Tribes near Colony and Nation settlements may spawn Raiders — hostile indigenous warriors who will pillage and attack nearby cities.
+[PARAGRAPH:1]An unoccupied tribe outside birth protection can spawn a raider if a civilization has more than 100 culture on the tribe tile and a city within two tiles. Each eligible adjacent city adds 25 percentage points to the chance, and each eligible city two tiles away adds 10, up to 100%. Harmony and Creolism exempt your cities. Each tribe checks once every five turns on normal speed, with checks spread across turns. A successful roll sends out one raider and can start a war with each contributing civilization.
 [NEWLINE][ICON_BULLET]The chance of a Raider spawning each turn is based on proximity. Cities adjacent to a Tribe have a much higher contribution than cities two tiles away.
 [ICON_BULLET]Multiple nearby cities stack their contributions, increasing the chance further.
 [ICON_BULLET]Raiders will not spawn if the Tribe already has units defending it.

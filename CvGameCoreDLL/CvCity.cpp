@@ -17622,8 +17622,26 @@ bool CvCity::isAutoRaze() const
 			break;
 		}
 	}
-	if (ePreviousPlayer != NO_PLAYER && GET_PLAYER(ePreviousPlayer).hasCivic(CIVIC_HARMONY))
+	if (ePreviousPlayer != NO_PLAYER && GET_PLAYER(ePreviousPlayer).getCultureGroup() == CULTURE_GROUP_NATIVE &&
+		GET_PLAYER(ePreviousPlayer).hasCivic(CIVIC_HARMONY))
 	{
+		// MacAurther: Protect cities with non-native ownership history from Harmony
+		CivilizationTypes eFounder = getOriginalCiv();
+		if (eFounder == NO_CIVILIZATION || GC.getCivilizationInfo(eFounder).getCultureGroup() != CULTURE_GROUP_NATIVE)
+		{
+			return false;
+		}
+
+		for (int i = 0; i < NUM_TOTAL_CIVILIZATIONS; ++i)
+		{
+			CivilizationTypes eCiv = (CivilizationTypes)i;
+			// City initialization also marks the new owner as having owned it
+			if (eCiv != getCivilizationType() && isEverOwned(eCiv) &&
+				GC.getCivilizationInfo(eCiv).getCultureGroup() != CULTURE_GROUP_NATIVE)
+			{
+				return false;
+			}
+		}
 		return true;
 	}
 
