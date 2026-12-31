@@ -25192,7 +25192,8 @@ CvCity* CvPlayer::findSlaveCity() const
 				{
 					pLoopPlot = plotCity(pLoopCity->getX_INLINE(), pLoopCity->getY_INLINE(), iJ);
 
-					if (pLoopPlot->getBonusType() == eBonus && !pLoopPlot->isSlaveImprovement())
+					// MacAurther: do null check
+					if (pLoopPlot != NULL && pLoopPlot->getBonusType() == eBonus && !pLoopPlot->isSlaveImprovement())
 					{
 						lViableCities.push_back(pLoopCity);
 					}

@@ -4504,7 +4504,7 @@ Your stability level can change during a stability check. As long it is higher t
 [H2]Native Interactions:[\H2]
 [PARAGRAPH:1]When playing as a Native Civilization, the number of options for interacting/removing Tribes is limited:
 [ICON_BULLET]Tribes can be conquered and pillaged as normal.
-[ICON_BULLET]With the [LINK=CIVIC_NOMADIC]Nomadic[\LINK] AND [LINK=CIVIC_CHIEF]Chief[\LINK] civics together, you can migrate your cities on top of Tribes, which removes them peacefully.
+[ICON_BULLET]With both [LINK=CIVIC_NOMADIC]Nomadic[\LINK] and [LINK=CIVIC_CHIEF]Chief[\LINK], you can peacefully remove a Tribe by moving a city onto its tile. Cities with World Wonders cannot migrate.
 [ICON_BULLET]With the [LINK=CIVIC_TRIBAL_CONFEDERACY]Tribal Confederacy[\LINK] civic, you can bribe Indigenous defenders with a Spy to have them join your side.
 [H2]Colony/Nation Interactions:[\H2]
 [PARAGRAPH:1]When playing as a Colony or Nation Civilization, the number of options for interacting/removing Tribes is slightly greater:

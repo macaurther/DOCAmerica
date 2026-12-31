@@ -2568,6 +2568,9 @@ bool CvCity::canCreate(ProjectTypes eProject, bool bContinue, bool bTestVisible)
 		// Make sure player has the right civic
 		if(!GET_PLAYER(getOwner()).hasCivic(CIVIC_NOMADIC)) return false;
 
+		// Cities with World Wonders cannot migrate
+		if (getNumWorldWonders() > 0) return false;
+
 		// Get new plot
 		DirectionTypes direction = (DirectionTypes)(eProject - PROJECT_MIGRATE_N);
 		CvPlot* pNewPlot = plotDirection(getX_INLINE(), getY_INLINE(), direction);

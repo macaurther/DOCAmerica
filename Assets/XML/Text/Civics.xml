@@ -1558,19 +1558,19 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CIVIC_NOMADIC_STRATEGY</Tag>
-		<English>Light Cavalry produced with [ICON_FOOD]; cities can migrate, granting [ICON_FOOD]</English>
-		<French>Light Cavalry produced with [ICON_FOOD]; cities can migrate, granting [ICON_FOOD]</French>
-		<German>Light Cavalry produced with [ICON_FOOD]; cities can migrate, granting [ICON_FOOD]</German>
-		<Italian>Light Cavalry produced with [ICON_FOOD]; cities can migrate, granting [ICON_FOOD]</Italian>
-		<Spanish>Light Cavalry produced with [ICON_FOOD]; cities can migrate, granting [ICON_FOOD]</Spanish>
+		<English>Light Cavalry produced with [ICON_FOOD]; cities without World Wonders can migrate, granting [ICON_FOOD]</English>
+		<French>Light Cavalry produced with [ICON_FOOD]; cities without World Wonders can migrate, granting [ICON_FOOD]</French>
+		<German>Light Cavalry produced with [ICON_FOOD]; cities without World Wonders can migrate, granting [ICON_FOOD]</German>
+		<Italian>Light Cavalry produced with [ICON_FOOD]; cities without World Wonders can migrate, granting [ICON_FOOD]</Italian>
+		<Spanish>Light Cavalry produced with [ICON_FOOD]; cities without World Wonders can migrate, granting [ICON_FOOD]</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CIVIC_NOMADIC_HELP</Tag>
-		<English>[ICON_BULLET]Cities can migrate[NEWLINE][ICON_BULLET]Gain [ICON_FOOD] after migrating</English>
-		<French>[ICON_BULLET]Cities can migrate[NEWLINE][ICON_BULLET]Gain [ICON_FOOD] after migrating</French>
-		<German>[ICON_BULLET]Cities can migrate[NEWLINE][ICON_BULLET]Gain [ICON_FOOD] after migrating</German>
-		<Italian>[ICON_BULLET]Cities can migrate[NEWLINE][ICON_BULLET]Gain [ICON_FOOD] after migrating</Italian>
-		<Spanish>[ICON_BULLET]Cities can migrate[NEWLINE][ICON_BULLET]Gain [ICON_FOOD] after migrating</Spanish>
+		<English>[ICON_BULLET]Cities without World Wonders can migrate[NEWLINE][ICON_BULLET]Gain [ICON_FOOD] after migrating</English>
+		<French>[ICON_BULLET]Cities without World Wonders can migrate[NEWLINE][ICON_BULLET]Gain [ICON_FOOD] after migrating</French>
+		<German>[ICON_BULLET]Cities without World Wonders can migrate[NEWLINE][ICON_BULLET]Gain [ICON_FOOD] after migrating</German>
+		<Italian>[ICON_BULLET]Cities without World Wonders can migrate[NEWLINE][ICON_BULLET]Gain [ICON_FOOD] after migrating</Italian>
+		<Spanish>[ICON_BULLET]Cities without World Wonders can migrate[NEWLINE][ICON_BULLET]Gain [ICON_FOOD] after migrating</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CIVIC_INTEGRATION</Tag>

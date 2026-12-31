@@ -386,6 +386,9 @@ def lMigrateCities(iGameTurn):
 		return
 	
 	for iIndex, pOldCity in enumerate(data.lMigrateCities):
+		if pOldCity.getNumWorldWonders() > 0:
+			continue
+
 		iXNew = data.lMigrateX[iIndex]
 		iYNew = data.lMigrateY[iIndex]
 		
